@@ -74,7 +74,7 @@ Click a bank (A to D or USER), then choose the patch number. You can type the nu
 ![The bank buttons and patch number in the PATCH section](images/patch-bank.png)
 
 - **Banks A to D, Pro:** the device shows the name and all the settings of the patch. This works whether you change the patch in the device or on the SE-02.
-- **Banks A to D, Free:** the SE-02 changes patch, but the controls don't show its settings. You can look them up in the [list of internal patch settings](https://docs.google.com/spreadsheets/d/1zJmz5ad9fS3aHJqgGKdADPPzl_yOuUhzEEpQCFko_3c/edit).
+- **Banks A to D, Free:** the SE-02 changes patch, but the controls don't show its settings. You can look them up in the [list of internal patches](patches.md).
 - **USER bank, both editions:** the SE-02 changes patch, but the controls don't show its settings. The device can't read the patches stored in this bank.
 
 The current settings are saved with your Live set.
@@ -218,4 +218,5 @@ The SE-02 has no release controls. Its decay settings can also act as the releas
 
 - [The Missing Manual](https://sunshine-jones.com/roland-boutiquestudio-electronics-se-02-the-missing-manual/) by Sunshine Jones, a must-read for getting the most out of the SE-02
 - [Roland's SE-02 manuals](https://www.roland.com/global/support/by_product/se-02/owners_manuals/)
-- [Settings of all the internal patches](https://docs.google.com/spreadsheets/d/1zJmz5ad9fS3aHJqgGKdADPPzl_yOuUhzEEpQCFko_3c/edit)
+- [Names and settings of the internal patches](patches.md)
+- [MIDI control changes](midi-cc.md) for every setting
