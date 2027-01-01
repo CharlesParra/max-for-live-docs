@@ -6,6 +6,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D1 Big Pulse
 
+Group: [Bass: Gritty](patches.md#bass-gritty)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -25,6 +27,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **4.72** |
 
 ## D2 PW Slapback
+
+Group: [Bass: Round](patches.md#bass-round)
 
 | Section | Settings |
 |---|---|
@@ -46,6 +50,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D3 Dark Doom
 
+Group: [Intervals &amp; Chords](patches.md#intervals--chords)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -65,6 +71,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D4 Gentle Buzz
+
+Group: [Bass: Round](patches.md#bass-round)
 
 | Section | Settings |
 |---|---|
@@ -86,6 +94,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D5 Mod Grinder
 
+Group: [Bass: Gritty](patches.md#bass-gritty)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -105,6 +115,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **5.91** |
 
 ## D6 Thumpdown
+
+Group: [Bass: Squelchy](patches.md#bass-squelchy)
 
 | Section | Settings |
 |---|---|
@@ -126,6 +138,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D7 Talkative
 
+Group: [Lead: Soft](patches.md#lead-soft)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -145,6 +159,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D8 80 Grand
+
+Group: [Plucks &amp; Keys](patches.md#plucks--keys)
 
 | Section | Settings |
 |---|---|
@@ -166,6 +182,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D9 Boom Room
 
+Group: [Bass: Round](patches.md#bass-round)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -185,6 +203,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.48** |
 
 ## D10 Mystic Creep
+
+Group: [Lead: Bright](patches.md#lead-bright)
 
 | Section | Settings |
 |---|---|
@@ -206,6 +226,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D11 Grab This
 
+Group: [Bass: Punchy](patches.md#bass-punchy)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -225,6 +247,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D12 Toner
+
+Group: [Bass: Round](patches.md#bass-round)
 
 | Section | Settings |
 |---|---|
@@ -246,6 +270,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D13 Basso Rel
 
+Group: [Bass: Gritty](patches.md#bass-gritty)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -265,6 +291,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **6.69** |
 
 ## D14 Big Width
+
+Group: [Bass: Round](patches.md#bass-round)
 
 | Section | Settings |
 |---|---|
@@ -286,6 +314,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D15 The Growling
 
+Group: [Bass: Wobble](patches.md#bass-wobble)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -305,6 +335,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D16 Pounder
+
+Group: [Bass: Gritty](patches.md#bass-gritty)
 
 | Section | Settings |
 |---|---|
@@ -326,6 +358,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D17 Pulse Monkey
 
+Group: [Bass: Punchy](patches.md#bass-punchy)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -345,6 +379,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **6.3** |
 
 ## D18 Semi-Sneak
+
+Group: [Bass: Round](patches.md#bass-round)
 
 | Section | Settings |
 |---|---|
@@ -366,6 +402,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D19 Lookout
 
+Group: [Bass: Gritty](patches.md#bass-gritty)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -385,6 +423,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **5.51** |
 
 ## D20 Res Treatment
+
+Group: [Bass: Gritty](patches.md#bass-gritty)
 
 | Section | Settings |
 |---|---|
@@ -406,6 +446,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D21 Buzzomi
 
+Group: [Bass: Gritty](patches.md#bass-gritty)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **On**, Bend Range **2** |
@@ -425,6 +467,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.09** |
 
 ## D22 Flazz
+
+Group: [Bass: Squelchy](patches.md#bass-squelchy)
 
 | Section | Settings |
 |---|---|
@@ -446,6 +490,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D23 Major Sick
 
+Group: [Lead: Gritty](patches.md#lead-gritty)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -465,6 +511,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **9.45** |
 
 ## D24 Freq-went
+
+Group: [Intervals &amp; Chords](patches.md#intervals--chords)
 
 | Section | Settings |
 |---|---|
@@ -486,6 +534,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D25 Deep Cut
 
+Group: [Bass: Wobble](patches.md#bass-wobble)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -505,6 +555,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **6.69** |
 
 ## D26 PM Sweeny
+
+Group: [Bass: Round](patches.md#bass-round)
 
 | Section | Settings |
 |---|---|
@@ -526,6 +578,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D27 Race Bandit
 
+Group: [Lead: Bright](patches.md#lead-bright)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -545,6 +599,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **6.3** |
 
 ## D28 Wall Widener
+
+Group: [Bass: Round](patches.md#bass-round)
 
 | Section | Settings |
 |---|---|
@@ -566,6 +622,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D29 Club Oz
 
+Group: [Plucks &amp; Keys](patches.md#plucks--keys)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -585,6 +643,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D30 PWM Poke
+
+Group: [Plucks &amp; Keys](patches.md#plucks--keys)
 
 | Section | Settings |
 |---|---|
@@ -606,6 +666,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D31 Slide Bar
 
+Group: [Intervals &amp; Chords](patches.md#intervals--chords)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -625,6 +687,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D32 Sharper Edge
+
+Group: [Bass: Gritty](patches.md#bass-gritty)
 
 | Section | Settings |
 |---|---|
@@ -646,6 +710,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D33 Blitz Creed
 
+Group: [Bass: Squelchy](patches.md#bass-squelchy)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -665,6 +731,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.48** |
 
 ## D34 OCT-Tamer
+
+Group: [Intervals &amp; Chords](patches.md#intervals--chords)
 
 | Section | Settings |
 |---|---|
@@ -686,6 +754,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D35 Wonder Buzz
 
+Group: [Bass: Round](patches.md#bass-round)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -705,6 +775,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **6.3** |
 
 ## D36 Re-tort
+
+Group: [Bass: Gritty](patches.md#bass-gritty)
 
 | Section | Settings |
 |---|---|
@@ -726,6 +798,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D37 Push Clubber
 
+Group: [Bass: Round](patches.md#bass-round)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -745,6 +819,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **5.12** |
 
 ## D38 Escape
+
+Group: [Pads &amp; Swells](patches.md#pads--swells)
 
 | Section | Settings |
 |---|---|
@@ -766,6 +842,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D39 Flame Thrower
 
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **2**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -785,6 +863,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **4.72** |
 
 ## D40 Drowned
+
+Group: [Plucks &amp; Keys](patches.md#plucks--keys)
 
 | Section | Settings |
 |---|---|
@@ -806,6 +886,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D41 Tempted
 
+Group: [Lead: Gritty](patches.md#lead-gritty)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -825,6 +907,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **3.94** |
 
 ## D42 Quiver Synth
+
+Group: [Lead: Gritty](patches.md#lead-gritty)
 
 | Section | Settings |
 |---|---|
@@ -846,6 +930,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D43 Cut Throat
 
+Group: [Intervals &amp; Chords](patches.md#intervals--chords)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -865,6 +951,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **9.45** |
 
 ## D44 Rubber Balls
+
+Group: [Bass: Punchy](patches.md#bass-punchy)
 
 | Section | Settings |
 |---|---|
@@ -886,6 +974,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D45 Hint of Noise
 
+Group: [Plucks &amp; Keys](patches.md#plucks--keys)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -905,6 +995,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D46 Emergence-E
+
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
 
 | Section | Settings |
 |---|---|
@@ -926,6 +1018,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D47 PWM-PVC
 
+Group: [Lead: Gritty](patches.md#lead-gritty)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -945,6 +1039,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.87** |
 
 ## D48 House of Hurt
+
+Group: [Bass: Gritty](patches.md#bass-gritty)
 
 | Section | Settings |
 |---|---|
@@ -966,6 +1062,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D49 Ace Lazor
 
+Group: [Bass: Wobble](patches.md#bass-wobble)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -985,6 +1083,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D50 Decadent
+
+Group: [Bass: Gritty](patches.md#bass-gritty)
 
 | Section | Settings |
 |---|---|
@@ -1006,6 +1106,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D51 F-Townie
 
+Group: [Lead: Bright](patches.md#lead-bright)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1025,6 +1127,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D52 Compu-Punk
+
+Group: [Lead: Bright](patches.md#lead-bright)
 
 | Section | Settings |
 |---|---|
@@ -1046,6 +1150,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D53 Waza Wound
 
+Group: [Lead: Bright](patches.md#lead-bright)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1065,6 +1171,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.87** |
 
 ## D54 Rub Shortie
+
+Group: [Lead: Bright](patches.md#lead-bright)
 
 | Section | Settings |
 |---|---|
@@ -1086,6 +1194,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D55 Red Light
 
+Group: [Lead: Gritty](patches.md#lead-gritty)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1105,6 +1215,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.87** |
 
 ## D56 Repobottom
+
+Group: [Bass: Wobble](patches.md#bass-wobble)
 
 | Section | Settings |
 |---|---|
@@ -1126,6 +1238,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D57 Orange Alert
 
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1145,6 +1259,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **4.33** |
 
 ## D58 Ron-Bots
+
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
 
 | Section | Settings |
 |---|---|
@@ -1166,6 +1282,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D59 After Thump
 
+Group: [Kicks &amp; Toms](patches.md#kicks--toms)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1185,6 +1303,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **6.3** |
 
 ## D60 Wah-Na Drone
+
+Group: [Drones &amp; Sweeps](patches.md#drones--sweeps)
 
 | Section | Settings |
 |---|---|
@@ -1206,6 +1326,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D61 Cloister
 
+Group: [Effects &amp; Noise](patches.md#effects--noise)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1225,6 +1347,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **9.06** |
 
 ## D62 Afterlife
+
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
 
 | Section | Settings |
 |---|---|
@@ -1246,6 +1370,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D63 Replicants
 
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1265,6 +1391,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.87** |
 
 ## D64 Voxinox
+
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
 
 | Section | Settings |
 |---|---|
@@ -1286,6 +1414,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D65 Distant Chime
 
+Group: [Bells &amp; Metallic](patches.md#bells--metallic)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1305,6 +1435,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.87** |
 
 ## D66 Basstile
+
+Group: [Bass: Gritty](patches.md#bass-gritty)
 
 | Section | Settings |
 |---|---|
@@ -1326,6 +1458,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D67 Rumble Hum
 
+Group: [Bass: Round](patches.md#bass-round)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1345,6 +1479,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **9.06** |
 
 ## D68 Armagedoom
+
+Group: [Bass: Gritty](patches.md#bass-gritty)
 
 | Section | Settings |
 |---|---|
@@ -1366,6 +1502,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D69 Lowered
 
+Group: [Bass: Round](patches.md#bass-round)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1385,6 +1523,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D70 Echo Crunch
+
+Group: [Bass: Gritty](patches.md#bass-gritty)
 
 | Section | Settings |
 |---|---|
@@ -1406,6 +1546,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D71 Entervallic
 
+Group: [Intervals &amp; Chords](patches.md#intervals--chords)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1425,6 +1567,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.87** |
 
 ## D72 Juiced Up
+
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
 
 | Section | Settings |
 |---|---|
@@ -1446,6 +1590,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D73 Pulse OTD
 
+Group: [Lead: Bright](patches.md#lead-bright)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1465,6 +1611,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.87** |
 
 ## D74 Echo Sweep
+
+Group: [Drones &amp; Sweeps](patches.md#drones--sweeps)
 
 | Section | Settings |
 |---|---|
@@ -1486,6 +1634,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D75 Sand Tower
 
+Group: [Bass: Punchy](patches.md#bass-punchy)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1505,6 +1655,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D76 Cutter Chop
+
+Group: [Lead: Bright](patches.md#lead-bright)
 
 | Section | Settings |
 |---|---|
@@ -1526,6 +1678,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D77 Rideout
 
+Group: [Lead: Gritty](patches.md#lead-gritty)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1545,6 +1699,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D78 Paralies
+
+Group: [Bass: Punchy](patches.md#bass-punchy)
 
 | Section | Settings |
 |---|---|
@@ -1566,6 +1722,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D79 Shiver Chamber
 
+Group: [Lead: Soft](patches.md#lead-soft)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1585,6 +1743,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.87** |
 
 ## D80 St. Hip
+
+Group: [Bass: Wobble](patches.md#bass-wobble)
 
 | Section | Settings |
 |---|---|
@@ -1606,6 +1766,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D81 Harmmonixe
 
+Group: [Intervals &amp; Chords](patches.md#intervals--chords)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1625,6 +1787,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D82 Delayed Buzz
+
+Group: [Bass: Gritty](patches.md#bass-gritty)
 
 | Section | Settings |
 |---|---|
@@ -1646,6 +1810,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D83 X-Cross
 
+Group: [Bass: Wobble](patches.md#bass-wobble)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1665,6 +1831,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **3.94** |
 
 ## D84 Smooth Purple
+
+Group: [Bass: Round](patches.md#bass-round)
 
 | Section | Settings |
 |---|---|
@@ -1686,6 +1854,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D85 Slow Burn
 
+Group: [Lead: Gritty](patches.md#lead-gritty)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1705,6 +1875,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D86 Swallowed Triad
+
+Group: [Pads &amp; Swells](patches.md#pads--swells)
 
 | Section | Settings |
 |---|---|
@@ -1726,6 +1898,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D87 Deep 8
 
+Group: [Plucks &amp; Keys](patches.md#plucks--keys)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1745,6 +1919,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.87** |
 
 ## D88 Echo Release
+
+Group: [Plucks &amp; Keys](patches.md#plucks--keys)
 
 | Section | Settings |
 |---|---|
@@ -1766,6 +1942,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D89 Misqueto
 
+Group: [Lead: Bright](patches.md#lead-bright)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1785,6 +1963,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D90 Disto-FBK
+
+Group: [Lead: Gritty](patches.md#lead-gritty)
 
 | Section | Settings |
 |---|---|
@@ -1806,6 +1986,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D91 Y Saturate
 
+Group: [Lead: Gritty](patches.md#lead-gritty)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1825,6 +2007,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **6.3** |
 
 ## D92 Glass Knife
+
+Group: [Lead: Bright](patches.md#lead-bright)
 
 | Section | Settings |
 |---|---|
@@ -1846,6 +2030,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D93 P-MOD Cutter
 
+Group: [Lead: Gritty](patches.md#lead-gritty)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1865,6 +2051,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D94 Verge
+
+Group: [Pads &amp; Swells](patches.md#pads--swells)
 
 | Section | Settings |
 |---|---|
@@ -1886,6 +2074,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D95 Celovain
 
+Group: [Pads &amp; Swells](patches.md#pads--swells)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1905,6 +2095,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **6.3** |
 
 ## D96 Pulse Glider
+
+Group: [Pads &amp; Swells](patches.md#pads--swells)
 
 | Section | Settings |
 |---|---|
@@ -1926,6 +2118,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D97 Wide Condor
 
+Group: [Lead: Gritty](patches.md#lead-gritty)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1945,6 +2139,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **5.51** |
 
 ## D98 PMW Spread
+
+Group: [Lead: Bright](patches.md#lead-bright)
 
 | Section | Settings |
 |---|---|
@@ -1966,6 +2162,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D99 Agent 99
 
+Group: [Lead: Soft](patches.md#lead-soft)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -1985,6 +2183,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D100 Pale Axe
+
+Group: [Pads &amp; Swells](patches.md#pads--swells)
 
 | Section | Settings |
 |---|---|
@@ -2006,6 +2206,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D101 Mirror PW
 
+Group: [Lead: Soft](patches.md#lead-soft)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -2025,6 +2227,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **9.06** |
 
 ## D102 Scream Bouncer
+
+Group: [Bass: Wobble](patches.md#bass-wobble)
 
 | Section | Settings |
 |---|---|
@@ -2046,6 +2250,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D103 War Drummer
 
+Group: [Bass: Wobble](patches.md#bass-wobble)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **13** |
@@ -2065,6 +2271,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **4.72** |
 
 ## D104 Percolatte
+
+Group: [Bass: Wobble](patches.md#bass-wobble)
 
 | Section | Settings |
 |---|---|
@@ -2086,6 +2294,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D105 Warning Wave
 
+Group: [Bass: Wobble](patches.md#bass-wobble)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -2105,6 +2315,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **6.69** |
 
 ## D106 Swarm
+
+Group: [Effects &amp; Noise](patches.md#effects--noise)
 
 | Section | Settings |
 |---|---|
@@ -2126,6 +2338,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D107 Machine Beat
 
+Group: [Bass: Wobble](patches.md#bass-wobble)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -2145,6 +2359,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **8.66** |
 
 ## D108 Engine Room
+
+Group: [Bass: Wobble](patches.md#bass-wobble)
 
 | Section | Settings |
 |---|---|
@@ -2166,6 +2382,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D109 Acidic
 
+Group: [Bass: Wobble](patches.md#bass-wobble)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **12** |
@@ -2185,6 +2403,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **5.91** |
 
 ## D110 Steel Rim
+
+Group: [Effects &amp; Noise](patches.md#effects--noise)
 
 | Section | Settings |
 |---|---|
@@ -2206,6 +2426,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D111 Rhy Crypt
 
+Group: [Bass: Wobble](patches.md#bass-wobble)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **12** |
@@ -2225,6 +2447,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **4.72** |
 
 ## D112 Nuke Shadow
+
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
 
 | Section | Settings |
 |---|---|
@@ -2246,6 +2470,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D113 Warrior Drone
 
+Group: [Drones &amp; Sweeps](patches.md#drones--sweeps)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -2265,6 +2491,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D114 Apollo Drone
+
+Group: [Drones &amp; Sweeps](patches.md#drones--sweeps)
 
 | Section | Settings |
 |---|---|
@@ -2286,6 +2514,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D115 Euro Drone
 
+Group: [Drones &amp; Sweeps](patches.md#drones--sweeps)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -2305,6 +2535,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **10** |
 
 ## D116 Chasse Drone
+
+Group: [Drones &amp; Sweeps](patches.md#drones--sweeps)
 
 | Section | Settings |
 |---|---|
@@ -2326,6 +2558,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D117 Pierced
 
+Group: [Effects &amp; Noise](patches.md#effects--noise)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -2345,6 +2579,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **4.72** |
 
 ## D118 Triage
+
+Group: [Effects &amp; Noise](patches.md#effects--noise)
 
 | Section | Settings |
 |---|---|
@@ -2366,6 +2602,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D119 Elevated
 
+Group: [Effects &amp; Noise](patches.md#effects--noise)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **12** |
@@ -2385,6 +2623,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.87** |
 
 ## D120 Forbidden
+
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
 
 | Section | Settings |
 |---|---|
@@ -2406,6 +2646,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D121 Sevens-1
 
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **12** |
@@ -2425,6 +2667,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.87** |
 
 ## D122 Sevens-2
+
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
 
 | Section | Settings |
 |---|---|
@@ -2446,6 +2690,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D123 Come Aboard
 
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -2465,6 +2711,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **7.87** |
 
 ## D124 Static Swell
+
+Group: [Drones &amp; Sweeps](patches.md#drones--sweeps)
 
 | Section | Settings |
 |---|---|
@@ -2486,6 +2734,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D125 Kaos Calling
 
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -2505,6 +2755,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **3.94** |
 
 ## D126 FX Riffer
+
+Group: [Random &amp; Pulsing](patches.md#random--pulsing)
 
 | Section | Settings |
 |---|---|
@@ -2526,6 +2778,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 
 ## D127 ZIP Glider
 
+Group: [Effects &amp; Noise](patches.md#effects--noise)
+
 | Section | Settings |
 |---|---|
 | Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
@@ -2545,6 +2799,8 @@ All the settings of each patch, as the controller shows them. The dials go from 
 | Volume | VCA Volume **5.12** |
 
 ## D128 Tube Tunnel
+
+Group: [Bells &amp; Metallic](patches.md#bells--metallic)
 
 | Section | Settings |
 |---|---|
