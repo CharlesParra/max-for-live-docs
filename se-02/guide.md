@@ -2,6 +2,18 @@
 
 SE-02 Controller is a Max for Live MIDI device that controls the Roland SE-02 analog synthesizer from Ableton Live. It gives every function its own control, including the ones the SE-02 hides behind secondary menus. The layout keeps the basic arrangement of the synth, but groups some controls differently to make the sound easier to understand.
 
+## Why I made this
+
+I love the sounds the Roland SE-02 can make, and I appreciate how little space it takes up. But its small dials and switches make it hard to explore, and some of its settings are hidden in menus.
+
+I created the SE-02 Controller to learn how to program the synth and to study its built-in patches. Every setting has its own control, so you can see how a sound is made, change it, and hear what each part does.
+
+I hope it helps you explore the SE-02 too.
+
+Only the Pro Edition shows the settings of a built-in patch when you select it. If you use the Free Edition, you can look them up in the [list of internal patches](patches.md).
+
+## In this guide
+
 This guide covers Pro Edition 1.3 and Free Edition 1.1. See the [release notes](release-notes.md) for what changed in each version.
 
 - [Free and Pro editions](#free-and-pro-editions)
