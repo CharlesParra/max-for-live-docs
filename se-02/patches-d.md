@@ -2320,21 +2320,21 @@ Group: [Effects &amp; Noise](patches.md#effects--noise)
 
 | Section | Settings |
 |---|---|
-| Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **2** |
-| Control | Glide **0.04**, Type **EXP**, Wheel Mix **0**, XMOD **O2-VCF** |
-| Velocity, aftertouch, wheel | Velocity to VCF **5.91**, Aftertouch to VCO **0.47**, Aftertouch to VCF **10**, Wheel to VCF **10**, Wheel LFO to VCO **100%**, Wheel LFO to VCF **100%** |
-| OSC 1 | Range **2'**, Waveform **SQUARE** |
-| OSC 2 | Range **2'**, Waveform **SAW**, Fine **3.85**, VCF Envelope **0.02**, Sync **Off** |
-| OSC 3 | Range **8'**, Waveform **PULSE-W**, Fine **-0.03**, Keyboard Tracking **On** |
-| XMOD | OSC 2 to VCF **2.82**, OSC 3 to OSC 2 **0**, OSC 3 to OSC 1, 2 PW **0** |
+| Pitch | Octave **0**, Transpose **0**, Transpose switch **Off**, Bend Range **24** |
+| Control | Glide **0**, Type **EXP**, Wheel Mix **0**, XMOD **O2-VCF** |
+| Velocity, aftertouch, wheel | Velocity to VCF **0**, Aftertouch to VCO **0**, Aftertouch to VCF **0**, Wheel to VCF **5.04**, Wheel LFO to VCO **50%**, Wheel LFO to VCF **OFF** |
+| OSC 1 | Range **16'**, Waveform **SAW** |
+| OSC 2 | Range **LO**, Waveform **SQUARE**, Fine **3.03**, VCF Envelope **-1.27**, Sync **Off** |
+| OSC 3 | Range **LO**, Waveform **TRIANGLE**, Fine **-7.5**, Keyboard Tracking **On** |
+| XMOD | OSC 2 to VCF **5.22**, OSC 3 to OSC 2 **5.37**, OSC 3 to OSC 1, 2 PW **9.57** |
 | Pulse width LFO | Rate **0**, Depth **0** |
-| Mixer | OSC 1 **0**, OSC 2 **0**, OSC 3 **0**, Feedback **0**, Noise **10** |
-| VCF | Cutoff **-4.96**, Emphasis **0**, Contour **10**, Key Track 1/3 **On**, Key Track 2/3 **Off**, Key Trigger **On**, Polarity **INVERT** |
-| VCF envelope | Attack **7.65**, Decay **10**, Sustain **9.88** |
-| VCA envelope | Attack **4.16**, Decay **8.12**, Sustain **10**, Release **OFF**, Trigger **GATE** |
-| LFO | Rate **5.02**, Waveform **SINE**, To VCO **3.49**, To VCF **6.12**, Mode **FREE**, Sync **OFF** |
-| Delay | Time **8.2**, Regeneration **2.55**, Amount **9.76** |
-| Volume | VCA Volume **8.66** |
+| Mixer | OSC 1 **10**, OSC 2 **6.55**, OSC 3 **10**, Feedback **0**, Noise **0** |
+| VCF | Cutoff **-0.41**, Emphasis **2.71**, Contour **4.82**, Key Track 1/3 **Off**, Key Track 2/3 **Off**, Key Trigger **Off**, Polarity **INVERT** |
+| VCF envelope | Attack **5.84**, Decay **1.73**, Sustain **5.37** |
+| VCA envelope | Attack **0**, Decay **6.08**, Sustain **10**, Release **VCA**, Trigger **GATE** |
+| LFO | Rate **3.37**, Waveform **SQUARE-N**, To VCO **7.49**, To VCF **10**, Mode **FREE**, Sync **OFF** |
+| Delay | Time **10**, Regeneration **5.92**, Amount **7.33** |
+| Volume | VCA Volume **6.3** |
 
 ## D107 Machine Beat
 
