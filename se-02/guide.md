@@ -16,7 +16,10 @@ Only the Pro Edition shows the settings of a built-in patch when you select it. 
 
 This guide covers Pro Edition 1.3 and Free Edition 1.1. See the [release notes](release-notes.md) for what changed in each version.
 
+Version 2 of the Pro Edition isn't released yet. You can read about it in the [version 2 guide](guide-v2.md).
+
 - [Free and Pro editions](#free-and-pro-editions)
+- [Versions and updates](#versions-and-updates)
 - [Setup](#setup)
 - [Selecting patches](#selecting-patches)
 - [Local patches (Pro)](#local-patches-pro)
@@ -46,6 +49,17 @@ In the Free Edition, the round button in the PATCH section sends all the setting
 Every parameter can also be controlled from [Ableton Push](https://www.ableton.com/en/push/). The device maps its parameters to the Push's knobs automatically.
 
 ![SE-02 parameters on the display of an Ableton Push](images/push.jpg)
+
+## Versions and updates
+
+I continue to maintain version 1 of both editions, but its updates only fix bugs. New features will come in version 2, which will be for the Pro Edition only.
+
+| Version | Editions | Updates | Guide |
+|---|---|---|---|
+| 1 | Free and Pro | Bug fixes only | This guide |
+| 2, not released yet | Pro | New features and bug fixes | [Version 2 guide](guide-v2.md) |
+
+A Live set keeps using the version you made it with until you replace the device, so you can stay on version 1 if it does what you need.
 
 ## Setup
 
